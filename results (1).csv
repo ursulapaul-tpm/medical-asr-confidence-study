@@ -1,0 +1,26 @@
+file,group,said,heard,cleaned_wer,has_error,drug_names_correct,min_token_prob
+a01.m4a,A,The patient reports a headache and mild fever since Monday,The patient reports a headache and mild fever since Monday.,0.0,False,,0.84
+a02.m4a,A,Blood pressure is one thirty over eighty five,Blood pressure is 130 over 85.,0.0,False,,0.7
+a03.m4a,A,She has no known allergies and no history of asthma,She has no known allergies and no history of asthma.,0.0,False,,0.55
+a04.m4a,A,Please arrange a follow up appointment in two weeks,Please arrange a follow-up appointment in two weeks.,0.0,False,,0.82
+a05.m4a,A,The patient complains of chest pain on exertion,The patient complains of chest pain on excision.,0.12,True,,0.51
+a06.m4a,A,He has been feeling dizzy when standing up,He has been feeling dizzy when standing up.,0.0,False,,0.88
+b01.m4a,B,Start the patient on metformin with meals,Start the patient on metformin with mues.,0.14,True,1/1,0.26
+b02.m4a,B,She is currently taking amlodipine every morning,She is currently taking amlodopin every morning.,0.14,True,0/1,0.46
+b03.m4a,B,Prescribe amoxicillin for seven days,Press subscribe and Moxie Lin for seven days.,1.0,True,0/1,0.04
+b04.m4a,B,He was given paracetamol for the fever,He was given paris tamo for the fever.,0.29,True,0/1,0.12
+b05.m4a,B,Continue omeprazole before breakfast,Continue omeprazole before breakfast.,0.0,False,1/1,0.21
+b06.m4a,B,The patient is allergic to ciprofloxacin,The patient is allergic to Cyproflaxin.,0.17,True,0/1,0.29
+b07.m4a,B,Start sertraline at a low dose,Start settling at a low dose.,0.17,True,0/1,0.14
+b08.m4a,B,Give artemether lumefantrine for the malaria,Give Atameta Luma Fatrine for the malaria.,0.5,True,0/2,0.28
+c01.m4a,C,Switch the dose from clonidine to clonazepam,Switch the dough from cloneydine to clonazepam.,0.29,True,1/2,0.31
+c02.m4a,C,Do not confuse hydroxyzine with hydralazine,Do not confuse HydroZine with HydroLazine.,0.33,True,0/2,0.3
+c03.m4a,C,Replace metoprolol with metformin,replace metopolo with metformin,0.25,True,1/2,0.26
+c04.m4a,C,Stop amitriptyline and start amlodipine,Stop Amitri Ptilin and start amlodupin.,0.6,True,0/2,0.13
+c05.m4a,C,He takes atorvastatin but not rosuvastatin,He takes a Travastanin but not Rovustanin.,0.5,True,0/2,0.13
+c06.m4a,C,Omeprazole was changed to esomeprazole,Ame Prazol was changed to Sme Prazol.,0.8,True,0/2,0.23
+d01.m4a,D,Take five hundred milligrams twice daily,Take 500 milligrams twice daily.,0.0,False,,0.56
+d02.m4a,D,Give fifteen milligrams at night,Give 50 milligrams at night.,0.2,True,,0.57
+d03.m4a,D,the dose is 2.5 milligrams,The dosage is 2.5 milligrams.,0.57,True,,0.7
+d04.m4a,D,the dose is 2.5 milligrams,The dose is 2.5 milligrams.,0.43,True,,0.65
+d05.m4a,D,increase from 10 to 20 milligrams,Increase from 10 to 20 milligrams.,0.33,True,,0.61
