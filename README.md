@@ -65,10 +65,16 @@ At the 0.5 threshold, the three errors that were not flagged were "exertion" hea
 
 1. **Ordinary clinical speech was transcribed almost perfectly** once formatting differences were removed. Errors concentrated on medical content.
 2. **Medication names were the main weakness.** Only 4 of 21 drug-name mentions were exactly right, and look-alike pairs (group C) had errors in every file.
-3. **Low confidence flagged the drug-name errors.** At a threshold of 0.5, all 13 files with errors in groups B and C were flagged, and the worst failures had very low values (for example "amoxicillin", probability about 0.04).
+3. **Low confidence flagged the drug-name errors.** At a threshold of 0.5, all 13 files with errors in groups B and C were flagged, and the worst failures had very low values (for example, "amoxicillin", probability about 0.04).
 4. **But the flag mostly separated drug-name sentences from plain ones, and it missed errors outside them.** Every flagged file was a drug-name sentence, including the one that was transcribed correctly (omeprazole, a false alarm). The three unflagged errors were "exertion" heard as "excision", "fifteen" heard as "50" (a tenfold-style dosing error), and the harmless "dose" to "dosage". With only one fully correct drug sentence in the sample, this study cannot show whether confidence separates right from wrong drug names. A raw confidence score is not a safe substitute for review.
 
-These observations motivate calibrated, post-hoc uncertainty estimation, and explanation methods that show clinicians *why* an output may be unreliable, rather than relying on raw model probabilities.
+These observations motivate calibrated, post-hoc uncertainty estimation and explanation methods that show clinicians *why* an output may be unreliable, rather than relying on raw model probabilities.
+
+## Research Relevance
+
+This exploratory study examines a challenge in trustworthy healthcare AI: strong overall transcription performance does not necessarily indicate reliability in clinically important cases. The findings highlight the limitations of relying on model confidence alone to identify potentially incorrect outputs.
+
+The work connects to my broader research interest in explainable and trustworthy AI, particularly uncertainty estimation, model reliability, and human oversight in clinical decision support. It has motivated my interest in investigating how AI systems can communicate the reliability and limitations of their predictions in ways that support informed clinical judgement.
 
 ## Limitations
 
@@ -83,7 +89,7 @@ These observations motivate calibrated, post-hoc uncertainty estimation, and exp
 
 - Add more speakers and accents, and noisy environments.
 - Compare model sizes and a medical-vocabulary biasing approach.
-- Evaluate calibration properly (e.g. reliability curves, expected calibration error) on a larger held-out set.
+- Evaluate calibration properly (e.g., reliability curves, expected calibration error) on a larger held-out set.
 - Test whether knowledge-based checks (for example, matching outputs against a drug-name vocabulary) can catch the errors that confidence misses.
 
 ## Reproducing
